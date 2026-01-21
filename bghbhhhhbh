@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Classes Dropdown</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 40px;
+        }
+
+        label {
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        select {
+            width: 300px;
+            padding: 10px;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <label for="classes">Classes:</label><br>
+
+    <select id="classes" name="classes">
+        <option value="">-- Select a Class --</option>
+        <option value="ekarnataka">E-Karnataka (Computer Lab)</option>
+        <option value="maths">Mathematics</option>
+        <option value="science">Science</option>
+        <option value="english">English</option>
+    </select>
+
+</body>
+</html>
